@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crazy Ferret Games</title>
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      background: #08091b url("background.png") center / cover fixed no-repeat;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 5, 24, .62);
+      z-index: -1;
+    }
+    header {
+      min-height: 55vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(2.5rem, 7vw, 5rem);
+      letter-spacing: 2px;
+      text-shadow: 4px 4px #09091c, 0 0 22px #655cff;
+    }
+    header p { font-size: 1.2rem; text-shadow: 2px 2px #000; }
+    .button {
+      display: inline-block;
+      padding: 13px 24px;
+      margin-top: 14px;
+      color: white;
+      background: #4545ed;
+      border: 2px solid #a5a2ff;
+      border-radius: 5px;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 4px 4px #09091c;
+    }
+    .button:hover { background: #6865ff; transform: translateY(-2px); }
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 30px 20px 70px;
+    }
+    .section-title {
+      text-align: center;
+      font-size: 2rem;
+      text-shadow: 3px 3px #000;
+      margin-bottom: 25px;
+    }
+    .game-card {
+      padding: 24px;
+      background: rgba(9, 10, 35, .91);
+      border: 2px solid #5654c9;
+      border-radius: 8px;
+      box-shadow: 0 0 24px rgba(67, 72, 255, .2);
+    }
+    .game-card h3 { margin: 0 0 8px; font-size: 1.6rem; }
+    .game-card p { color: #c9c9e8; line-height: 1.5; }
+    .game-frame {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      margin-top: 18px;
+      border: 2px solid #343b9e;
+      border-radius: 5px;
+      overflow: hidden;
+      background: #05050c;
+    }
+    .game-frame iframe { width: 100%; height: 100%; border: 0; display: block; }
+    .game-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+    footer {
+      padding: 22px;
+      text-align: center;
+      color: #aaa;
+      background: rgba(0, 0, 0, .8);
+    }
+    @media (max-width: 600px) {
+      .game-card { padding: 14px; }
+      .game-frame { aspect-ratio: 4 / 3; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>CRAZY FERRET GAMES</h1>
+    <p>Games made by a crazy ferret.</p>
+    <a class="button" href="#games">PLAY GAMES</a>
+  </header>
+
+  <main id="games">
+    <h2 class="section-title">GAMES</h2>
+    <section class="game-card">
+      <h3>Back Alley Brawl</h3>
+      <p>Fight your way through the streets in this arcade-style beat ’em up.</p>
+      <div class="game-actions">
+        <a class="button" href="back-alley-brawl.html" target="_blank" rel="noopener">OPEN FULL GAME</a>
+      </div>
+      <div class="game-frame">
+        <iframe src="back-alley-brawl.html" title="Back Alley Brawl game" allow="fullscreen; autoplay"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Crazy Ferret Games</footer>
+</body>
+</html>
